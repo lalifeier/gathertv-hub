@@ -1,19 +1,19 @@
-# GatherTV Hub
+# GatherTV Hub — Official Installers and Plugin Center
 
-Official public distribution repository for GatherTV installers, signed Runtime
-packages, and the official media extension catalog. Application source code and
-build/release scripts are maintained in the private GatherTV development
-repository (`lalifeier/flutter_riverpod_repo`).
+Official public distribution repository for GatherTV app installers and the
+official plugin center. The signed catalog retains the protocol name
+`extension-catalog.json` / `extension_catalog`, while the user-facing
+experience in the app is called **Plugin Center**.
 
 ## Repository Contents
 
-- `extension-catalog.json` on `main`: Ed25519-signed official extension catalog
+- `extension-catalog.json` on `main`: Ed25519-signed official plugin catalog
   index covering source bundles, signed Runtime APKs / Archives, player
   components, and asset bundles.
 - Versioned GitHub Releases: immutable, digest-pinned assets for published
-  GatherTV app packages and signed Runtime packages. The current
-  `runtime-release-2026-11-16-abi` release contains six signed Node.js, Python,
-  and Spider Runtime APKs; app installers and additional extensions are
+  GatherTV app packages and signed plugins, including Runtime packages. The
+  current `runtime-release-2026-11-16-abi` release contains six signed Node.js,
+  Python, and Spider Runtime APKs; app installers and additional plugins are
   published under new immutable release tags after build and signing.
 - No `runtime-manifest.json`, legacy Runtime distribution Worker, or
   compatibility manifest endpoint is maintained. Clients read only the signed
