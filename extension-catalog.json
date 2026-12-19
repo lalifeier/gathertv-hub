@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 1,
+  "sequence": 1,
+  "expiresAt": "2027-06-17T00:00:00.000Z",
+  "keyId": "release-1",
+  "entries": [
+    {
+      "id": "official.runtime.node",
+      "version": "1.0.0",
+      "type": "runtime",
+      "publisher": "GatherFlow",
+      "minHostVersion": "1.0.0",
+      "artifacts": [
+        {
+          "platform": "android",
+          "abis": [
+            "arm64-v8a"
+          ],
+          "artifactType": "runtime_apk",
+          "delivery": "runtime_apk",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/runtime-release-2026-11-16-abi/node-runtime-arm64-1.0.0-b1.apk",
+          "size": 17440121,
+          "sha256": "50b24df8a345f69d6812a307a72e6d62fc04eb8f8f81c3405d8bae8195146dda",
+          "fileFormat": "apk",
+          "versionCode": 1,
+          "minHostVersionCode": 1,
+          "certificateSha256": "77fc2ab7e0762d98de5d25be384e444c44127eda5a5f55f9542cda89d8d9c9dc"
+        },
+        {
+          "platform": "android",
+          "abis": [
+            "armeabi-v7a"
+          ],
+          "artifactType": "runtime_apk",
+          "delivery": "runtime_apk",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/runtime-release-2026-11-16-abi/node-runtime-armv7-1.0.0-b1.apk",
+          "size": 16967173,
+          "sha256": "36481c932b99a3e9b2130e01260e226c59623fc979d1a8d27367b2798cafc854",
+          "fileFormat": "apk",
+          "versionCode": 1,
+          "minHostVersionCode": 1,
+          "certificateSha256": "77fc2ab7e0762d98de5d25be384e444c44127eda5a5f55f9542cda89d8d9c9dc"
+        },
+        {
+          "platform": "android",
+          "abis": [
+            "x86_64"
+          ],
+          "artifactType": "runtime_apk",
+          "delivery": "runtime_apk",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/runtime-release-2026-11-16-abi/node-runtime-x86_64-1.0.0-b1.apk",
+          "size": 18746543,
+          "sha256": "437fe83b8ec04164d4493d527beb53c2670b92ffc4cc82186657bf7f22779654",
+          "fileFormat": "apk",
+          "versionCode": 1,
+          "minHostVersionCode": 1,
+          "certificateSha256": "77fc2ab7e0762d98de5d25be384e444c44127eda5a5f55f9542cda89d8d9c9dc"
+        }
+      ],
+      "runtimeCapability": "node",
+      "license": "MIT",
+      "source": "https://github.com/lalifeier/gathertv-hub",
+      "engineVersion": "18.20.4",
+      "description": "GatherTV Node.js runtime APK"
+    },
+    {
+      "id": "official.runtime.python",
+      "version": "1.0.0",
+      "type": "runtime",
+      "publisher": "GatherFlow",
+      "minHostVersion": "1.0.0",
+      "artifacts": [
+        {
+          "platform": "android",
+          "abis": [
+            "arm64-v8a"
+          ],
+          "artifactType": "runtime_apk",
+          "delivery": "runtime_apk",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/runtime-release-2026-11-16-abi/python-runtime-arm64-1.0.0-b1.apk",
+          "size": 22341869,
+          "sha256": "2c08077e46ae367b0ca8471ec8fc6e215e591bfda180f8a2520698c4ea93657b",
+          "fileFormat": "apk",
+          "versionCode": 1,
+          "minHostVersionCode": 1,
+          "certificateSha256": "77fc2ab7e0762d98de5d25be384e444c44127eda5a5f55f9542cda89d8d9c9dc"
+        }
+      ],
+      "runtimeCapability": "python",
+      "license": "PSF-2.0",
+      "source": "https://github.com/lalifeier/gathertv-hub",
+      "engineVersion": "3.10",
+      "pythonVersion": "3.10",
+      "description": "GatherTV Python runtime APK"
+    },
+    {
+      "id": "official.runtime.spider",
+      "version": "1.0.0",
+      "type": "runtime",
+      "publisher": "GatherFlow",
+      "minHostVersion": "1.0.0",
+      "artifacts": [
+        {
+          "platform": "android",
+          "abis": [
+            "arm64-v8a"
+          ],
+          "artifactType": "runtime_apk",
+          "delivery": "runtime_apk",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/runtime-release-2026-11-16-abi/spider-runtime-arm64-1.0.0-b1.apk",
+          "size": 2792937,
+          "sha256": "aa840903ffa2036a7964b0a8fd16d13aa687a3b890c388cfca127277f5a68980",
+          "fileFormat": "apk",
+          "versionCode": 1,
+          "minHostVersionCode": 1,
+          "certificateSha256": "77fc2ab7e0762d98de5d25be384e444c44127eda5a5f55f9542cda89d8d9c9dc"
+        },
+        {
+          "platform": "android",
+          "abis": [
+            "armeabi-v7a"
+          ],
+          "artifactType": "runtime_apk",
+          "delivery": "runtime_apk",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/runtime-release-2026-11-16-abi/spider-runtime-armv7-1.0.0-b1.apk",
+          "size": 2744891,
+          "sha256": "e35599a2bd438f6786d9207dd1d5ebb75d006c21782abf78dc7dc2ab37d31e1d",
+          "fileFormat": "apk",
+          "versionCode": 1,
+          "minHostVersionCode": 1,
+          "certificateSha256": "77fc2ab7e0762d98de5d25be384e444c44127eda5a5f55f9542cda89d8d9c9dc"
+        }
+      ],
+      "runtimeCapability": "spider",
+      "license": "MIT",
+      "source": "https://github.com/lalifeier/gathertv-hub",
+      "engineVersion": "QuickJS",
+      "description": "GatherTV Spider runtime APK"
+    }
+  ],
+  "keyAuthorizations": [
+    {
+      "keyId": "release-1",
+      "publicKey": "LFkJdbm-huKyOZYhD6ZTzH86S92RaDKmXdXcWqvJ-P4=",
+      "authorizedBy": "root-1",
+      "signature": "1unXrjhSUsJuFHPHy9AhbIuK_-F86EyfQ5rBX8K05SvKDJhRovzScdjH1CyT5myhNaEiofj_pzvdsVB5-J-vDg=="
+    }
+  ],
+  "signature": "M9Hk9KRA80t5Ng5CYyLutetogbFF7rqHjSQZwsOFhmoVz_q1DGaGjn9zUzSZESkm58nA19h-imB9atC2IrWlBQ=="
+}
