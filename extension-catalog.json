@@ -1,0 +1,393 @@
+{
+  "schemaVersion": 1,
+  "sequence": 2,
+  "expiresAt": "2027-06-17T00:00:00.000Z",
+  "keyId": "release-1",
+  "entries": [
+    {
+      "id": "official.player.ijk",
+      "version": "1.0.1",
+      "kind": "player",
+      "publisher": "GatherTV",
+      "minHostVersion": "1.0.0",
+      "payload": {
+        "apiVersion": 1,
+        "capabilities": [
+          "player.video"
+        ],
+        "dependencies": [],
+        "engineCapabilities": {
+          "httpProxy": true,
+          "superResolution": false,
+          "bufferControl": true,
+          "softwareDecode": true,
+          "subtitleTracks": false,
+          "firstFrame": true
+        }
+      },
+      "artifacts": [
+        {
+          "platform": "android",
+          "abis": [
+            "arm64-v8a"
+          ],
+          "delivery": "plugin_bundle",
+          "fileFormat": "zip",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.ijk-1.0.1-android-arm64-v8a.zip",
+          "size": 6294149,
+          "sha256": "78b7225de41a76510771d7bbc313c1868f301667252797dea3c98247be923977",
+          "executableFiles": [
+            "lib/libijk_plugin.so",
+            "lib/libijkffmpeg.so",
+            "lib/libijkplayer.so",
+            "lib/libijksdl.so"
+          ],
+          "requiredFiles": [
+            "lib/libijk_plugin.so",
+            "lib/libijkffmpeg.so",
+            "lib/libijkplayer.so",
+            "lib/libijksdl.so",
+            "licenses/COPYING.LGPLv2.1",
+            "licenses/NOTICE",
+            "licenses/THIRD_PARTY_LICENSES.txt",
+            "plugin.json"
+          ],
+          "pluginRuntime": "c_abi",
+          "entrypoint": "lib/libijk_plugin.so",
+          "manifestFile": "plugin.json",
+          "signature": "eDa2WfXVUvK2vhR2W3uf7dUmVSKxnszb-1s-mAy_DmGeKzHeqObTQb0ZsIswsx0qVdnjJt7J1qbkhbt7I73aCA"
+        },
+        {
+          "platform": "android",
+          "abis": [
+            "armeabi-v7a"
+          ],
+          "delivery": "plugin_bundle",
+          "fileFormat": "zip",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.ijk-1.0.1-android-armeabi-v7a.zip",
+          "size": 5384579,
+          "sha256": "2c5240af4d9a6297af088a026d6e2512ef18b36c7f5c2e21cfcd3cf70d669831",
+          "executableFiles": [
+            "lib/libijk_plugin.so",
+            "lib/libijkffmpeg.so",
+            "lib/libijkplayer.so",
+            "lib/libijksdl.so"
+          ],
+          "requiredFiles": [
+            "lib/libijk_plugin.so",
+            "lib/libijkffmpeg.so",
+            "lib/libijkplayer.so",
+            "lib/libijksdl.so",
+            "licenses/COPYING.LGPLv2.1",
+            "licenses/NOTICE",
+            "licenses/THIRD_PARTY_LICENSES.txt",
+            "plugin.json"
+          ],
+          "pluginRuntime": "c_abi",
+          "entrypoint": "lib/libijk_plugin.so",
+          "manifestFile": "plugin.json",
+          "signature": "QJh5GCQKSohmRRgFBvuiV0sOCUvHce2TFaB9YfYVG1M17Q6vv7yTVVCP68oYL39Z65M5g80LuAFxX-QHXbdtDA"
+        },
+        {
+          "platform": "android",
+          "abis": [
+            "x86_64"
+          ],
+          "delivery": "plugin_bundle",
+          "fileFormat": "zip",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.ijk-1.0.1-android-x86_64.zip",
+          "size": 6539394,
+          "sha256": "e1548db6e2a8c4037e71d72588d96a4fb2b6886ff9197bdc363f45a3d1eccf14",
+          "executableFiles": [
+            "lib/libijk_plugin.so",
+            "lib/libijkffmpeg.so",
+            "lib/libijkplayer.so",
+            "lib/libijksdl.so"
+          ],
+          "requiredFiles": [
+            "lib/libijk_plugin.so",
+            "lib/libijkffmpeg.so",
+            "lib/libijkplayer.so",
+            "lib/libijksdl.so",
+            "licenses/COPYING.LGPLv2.1",
+            "licenses/NOTICE",
+            "licenses/THIRD_PARTY_LICENSES.txt",
+            "plugin.json"
+          ],
+          "pluginRuntime": "c_abi",
+          "entrypoint": "lib/libijk_plugin.so",
+          "manifestFile": "plugin.json",
+          "signature": "DUK4baPGJv_TPyPWgPw6_cQTHa7zf7eZn8_T3zyjJ73lVzEkk3qugticwnoR_4FPkZD_LW0ok6TgjQpvBbZLBw"
+        }
+      ],
+      "displayName": "IJKPlayer",
+      "license": "LGPL-2.1-or-later",
+      "source": "https://github.com/CarGuo/ijkplayer/tree/4af4d9f9712efac867eef7de28372c7676335388",
+      "description": "IJKPlayer video plugin for Android (FFmpeg 6.1.7 + OpenSSL 3.5.10)."
+    },
+    {
+      "id": "official.player.exoplayer",
+      "version": "1.0.1",
+      "kind": "player",
+      "publisher": "GatherTV",
+      "minHostVersion": "1.0.0",
+      "payload": {
+        "apiVersion": 1,
+        "capabilities": [
+          "player.video"
+        ],
+        "dependencies": [],
+        "engineCapabilities": {
+          "httpProxy": true,
+          "superResolution": false,
+          "bufferControl": true,
+          "softwareDecode": false,
+          "subtitleTracks": true,
+          "firstFrame": true
+        }
+      },
+      "artifacts": [
+        {
+          "platform": "android",
+          "abis": [
+            "universal"
+          ],
+          "delivery": "plugin_bundle",
+          "fileFormat": "zip",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.exoplayer-1.0.1-android-universal.zip",
+          "size": 4147063,
+          "sha256": "50fb420184a29cbc7b31ceae0c6f70f03d5a31526df37939c80a3f167cfd8b97",
+          "executableFiles": [],
+          "requiredFiles": [
+            "exoplayer.jar",
+            "licenses/APACHE-2.0.txt",
+            "licenses/MPL-2.0.txt",
+            "licenses/THIRD_PARTY_LICENSES.txt",
+            "plugin.json"
+          ],
+          "pluginRuntime": "dex",
+          "entrypoint": "exoplayer.jar",
+          "manifestFile": "plugin.json",
+          "signature": "wVEICcPviOxbEMkoL20qEtlj1ZYkrW0mM6suFC-zjOKBsUiXYeDuj7xuvYrMSp3vcXiEUQT5fjKq860Ocvd0BQ"
+        }
+      ],
+      "displayName": "ExoPlayer",
+      "license": "Apache-2.0",
+      "source": "https://github.com/androidx/media/tree/release-1.9.2",
+      "description": "Self-contained AndroidX Media3 ExoPlayer 1.9.2 video plugin for Android (bundles Media3, OkHttp and Kotlin runtime in DEX; no dependency on video_player_android)."
+    },
+    {
+      "id": "official.runtime.node",
+      "version": "1.0.0",
+      "kind": "runtime",
+      "publisher": "GatherTV",
+      "minHostVersion": "1.0.0",
+      "payload": {
+        "capability": "node",
+        "engineVersion": "18.20.4",
+        "backend": "nodejs-android",
+        "isolation": "process"
+      },
+      "artifacts": [
+        {
+          "platform": "android",
+          "abis": [
+            "arm64-v8a"
+          ],
+          "delivery": "android_apk",
+          "fileFormat": "apk",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.runtime.node-1.0.0-android-arm64-v8a.apk",
+          "size": 53238617,
+          "sha256": "9f08cdd24276494ce698bfde0b61c83b124a5efc70a7f05958278ff468d70725",
+          "versionCode": 1,
+          "minHostVersionCode": 1,
+          "certificateSha256": "77fc2ab7e0762d98de5d25be384e444c44127eda5a5f55f9542cda89d8d9c9dc"
+        },
+        {
+          "platform": "android",
+          "abis": [
+            "armeabi-v7a"
+          ],
+          "delivery": "android_apk",
+          "fileFormat": "apk",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.runtime.node-1.0.0-android-armeabi-v7a.apk",
+          "size": 47973835,
+          "sha256": "be582513b2214a7603288770ece61392a9baa0066fa710cb719dc5865c8545ac",
+          "versionCode": 1,
+          "minHostVersionCode": 1,
+          "certificateSha256": "77fc2ab7e0762d98de5d25be384e444c44127eda5a5f55f9542cda89d8d9c9dc"
+        },
+        {
+          "platform": "android",
+          "abis": [
+            "x86_64"
+          ],
+          "delivery": "android_apk",
+          "fileFormat": "apk",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.runtime.node-1.0.0-android-x86_64.apk",
+          "size": 56168848,
+          "sha256": "e545ad0ea18ba37a6c119a667d3062742ac3350d5e47bca22a9598f38526330e",
+          "versionCode": 1,
+          "minHostVersionCode": 1,
+          "certificateSha256": "77fc2ab7e0762d98de5d25be384e444c44127eda5a5f55f9542cda89d8d9c9dc"
+        }
+      ],
+      "license": "MIT",
+      "source": "https://github.com/lalifeier/gathertv-hub",
+      "description": "GatherTV Node.js runtime APK"
+    },
+    {
+      "id": "official.runtime.spider",
+      "version": "1.0.0",
+      "kind": "runtime",
+      "publisher": "GatherTV",
+      "minHostVersion": "1.0.0",
+      "payload": {
+        "capability": "spider",
+        "engineVersion": "QuickJS",
+        "backend": "quickjs-android",
+        "isolation": "process"
+      },
+      "artifacts": [
+        {
+          "platform": "android",
+          "abis": [
+            "arm64-v8a"
+          ],
+          "delivery": "android_apk",
+          "fileFormat": "apk",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.runtime.spider-1.0.0-android-arm64-v8a.apk",
+          "size": 2819605,
+          "sha256": "830bbbb9531149a1a0c65ab2811ad09bf3ed7290b5947255c563dc90eac8011b",
+          "versionCode": 1,
+          "minHostVersionCode": 1,
+          "certificateSha256": "77fc2ab7e0762d98de5d25be384e444c44127eda5a5f55f9542cda89d8d9c9dc"
+        },
+        {
+          "platform": "android",
+          "abis": [
+            "armeabi-v7a"
+          ],
+          "delivery": "android_apk",
+          "fileFormat": "apk",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.runtime.spider-1.0.0-android-armeabi-v7a.apk",
+          "size": 2771555,
+          "sha256": "233149f0bd2c0abb4b0c5fbe7abcfee28ad3619ac83a3b54a204aeb6fad5cd58",
+          "versionCode": 1,
+          "minHostVersionCode": 1,
+          "certificateSha256": "77fc2ab7e0762d98de5d25be384e444c44127eda5a5f55f9542cda89d8d9c9dc"
+        }
+      ],
+      "license": "MIT",
+      "source": "https://github.com/lalifeier/gathertv-hub",
+      "description": "GatherTV Spider runtime APK"
+    },
+    {
+      "id": "official.runtime.python",
+      "version": "1.0.0",
+      "kind": "runtime",
+      "publisher": "GatherTV",
+      "minHostVersion": "1.0.0",
+      "payload": {
+        "capability": "python",
+        "engineVersion": "3.10",
+        "backend": "chaquopy",
+        "isolation": "process",
+        "dependenciesDigest": "015bff2dab689a25194a4b1afa82366b54b3afd5e07bd983ab870f63198b0a3b"
+      },
+      "artifacts": [
+        {
+          "platform": "android",
+          "abis": [
+            "arm64-v8a"
+          ],
+          "delivery": "runtime_archive",
+          "fileFormat": "zip",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.runtime.python-1.0.0-android-arm64-v8a.zip",
+          "size": 16940544,
+          "sha256": "5f8b99317c69852cf0cf7ea067bf4ae0a334d8d1504d9d07d493159993b1a5a5",
+          "executableFiles": [],
+          "requiredFiles": [
+            "cacert.pem",
+            "native/arm64-v8a/libpython3.10.so",
+            "python/bootstrap/java/chaquopy.so",
+            "python/stdlib/codecs.pyc",
+            "runtime.jar",
+            "runtime.json"
+          ]
+        },
+        {
+          "platform": "android",
+          "abis": [
+            "armeabi-v7a"
+          ],
+          "delivery": "runtime_archive",
+          "fileFormat": "zip",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.runtime.python-1.0.0-android-armeabi-v7a.zip",
+          "size": 16124903,
+          "sha256": "d4d5147cbdbdb052ac08ed2acdd0688b7a8aae9684cc714c8c03a32a04ecb058",
+          "executableFiles": [],
+          "requiredFiles": [
+            "cacert.pem",
+            "native/armeabi-v7a/libpython3.10.so",
+            "python/bootstrap/java/chaquopy.so",
+            "python/stdlib/codecs.pyc",
+            "runtime.jar",
+            "runtime.json"
+          ]
+        }
+      ],
+      "license": "PSF-2.0",
+      "source": "https://github.com/lalifeier/gathertv-hub",
+      "description": "GatherTV Python runtime archive (unpacked directory runtime)"
+    },
+    {
+      "id": "official.runtime.php",
+      "version": "1.0.0",
+      "kind": "runtime",
+      "publisher": "GatherTV",
+      "minHostVersion": "1.0.0",
+      "payload": {
+        "capability": "php",
+        "engineVersion": "8.2",
+        "backend": "bionic-pie-cli",
+        "isolation": "process"
+      },
+      "artifacts": [
+        {
+          "platform": "android",
+          "abis": [
+            "arm64-v8a"
+          ],
+          "delivery": "runtime_archive",
+          "fileFormat": "tar.gz",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.runtime.php-1.0.0-android-arm64-v8a.tar.gz",
+          "size": 6851771,
+          "sha256": "ad88fc7424fabf8e27d1613d9f8f93d8b43030d4f4d91a6cf8ac3e8cf1be5fc2",
+          "executableFiles": [
+            "bin/php"
+          ],
+          "requiredFiles": [
+            "bin/php",
+            "cacert.pem",
+            "php_host/bridge.php",
+            "php_host/server.php",
+            "runtime.json"
+          ]
+        }
+      ],
+      "license": "PHP-3.01",
+      "source": "https://github.com/lalifeier/gathertv-hub",
+      "description": "GatherTV PHP runtime archive (bionic PIE unpacked directory runtime)"
+    }
+  ],
+  "keyAuthorizations": [
+    {
+      "keyId": "release-1",
+      "publicKey": "LFkJdbm-huKyOZYhD6ZTzH86S92RaDKmXdXcWqvJ-P4",
+      "authorizedBy": "root-1",
+      "signature": "r8fZNvZ8Nq01mEoU40qGqsV-bIFvywox7lsQQ62YeOimr4LpA0V-GRE0GnUmi9F--QmilDVe7b4PXYuHu9A1AQ"
+    }
+  ],
+  "signature": "cI2WrmPgT0idUrleC1jD7P_7G_c85nGCnOPD6jn0EiM0a5uDPP2tCVggBMugGMVK8hDf1b0TC6hYBJnkIt5VCA"
+}
