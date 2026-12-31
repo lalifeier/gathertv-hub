@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "sequence": 5,
+  "sequence": 6,
   "expiresAt": "2027-06-17T00:00:00.000Z",
   "keyId": "release-1",
   "entries": [
@@ -127,7 +127,7 @@
     },
     {
       "id": "official.player.exoplayer",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "kind": "player",
       "publisher": "GatherTV",
       "minHostVersion": "1.0.0",
@@ -154,9 +154,9 @@
           ],
           "delivery": "plugin_bundle",
           "fileFormat": "zip",
-          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.exoplayer-1.1.1-android-universal.zip",
-          "size": 4152461,
-          "sha256": "b3d2d1919b26b7382cc403095435e0cbfae02bb4119a46e4b71ae6d281751f70",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.exoplayer-1.1.2-android-universal.zip",
+          "size": 4152760,
+          "sha256": "e459b4d87bc135e736c2a5523b5b2b378c30c48abd95f9c8c9cb4305cc363f5a",
           "executableFiles": [],
           "requiredFiles": [
             "exoplayer.jar",
@@ -168,7 +168,7 @@
           "pluginRuntime": "dex",
           "entrypoint": "exoplayer.jar",
           "manifestFile": "plugin.json",
-          "signature": "hnPMTV9HXFBRiuBaaW6C5PXcT0r6qwT047o4Qq4NxJY3aSgoxYXMNPcdotYK7uvxrhdt0615eBIpbWseQ2YvAg"
+          "signature": "XWK3yFT_AHbq0FFSfG9p8P0H2rg31Nuub-hIwa1LqEzS5BWbi7M-qLnS0k5X_JzKK5s8Fx0Ia1aRvQGeleHeBg"
         }
       ],
       "displayName": "ExoPlayer",
@@ -389,5 +389,5 @@
       "signature": "r8fZNvZ8Nq01mEoU40qGqsV-bIFvywox7lsQQ62YeOimr4LpA0V-GRE0GnUmi9F--QmilDVe7b4PXYuHu9A1AQ"
     }
   ],
-  "signature": "m40biirgWw0ud27-Y_NODTUxVWy4dV_Yv6uPv2hht_Db9BI7nnd7wKwCjvkHQ4WQgyQe594jtkeajJl1uIBCBQ"
+  "signature": "x4LhPWRoeEY0cP4Vi4d7pIZ2F9we0Py_5lh0vEE0fzKv1Vnd3j4LgAb90_rfTNQZmnGz5wxii10zdn8p6BV2Bw"
 }
