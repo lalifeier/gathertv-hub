@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "sequence": 4,
+  "sequence": 5,
   "expiresAt": "2027-06-17T00:00:00.000Z",
   "keyId": "release-1",
   "entries": [
     {
       "id": "official.player.ijk",
-      "version": "1.1.0",
+      "version": "1.1.2",
       "kind": "player",
       "publisher": "GatherTV",
       "minHostVersion": "1.0.0",
@@ -33,9 +33,9 @@
           ],
           "delivery": "plugin_bundle",
           "fileFormat": "zip",
-          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.ijk-1.1.0-android-arm64-v8a.zip",
-          "size": 6296051,
-          "sha256": "4361b2d3d65c373a76b78fe49051c2deab907d05b4a1afd5b7f78389ffa103db",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.ijk-1.1.2-android-arm64-v8a.zip",
+          "size": 6296719,
+          "sha256": "959fedb9c384abc2f098f73e38d8602e6b0d505822a7c251f64504cc49326436",
           "executableFiles": [
             "lib/libijk_plugin.so",
             "lib/libijkffmpeg.so",
@@ -55,7 +55,7 @@
           "pluginRuntime": "c_abi",
           "entrypoint": "lib/libijk_plugin.so",
           "manifestFile": "plugin.json",
-          "signature": "7jFmimlc2kI6GHa-dbd84Tpcy4nrd_ceF4pKuAsmi3J0yDkLkyZN9nOWmTgFtbmdHlQ8-IEBCwvuLbpNPBoADA"
+          "signature": "ypuD-UgheWMhS_O8aSo8evUXxuGKRZX17Xrwjc0P8ZG7Cl43GQI-Q9ZiL3ZcE3xbpupr-JBl4wMRmqUSPxNjDA"
         },
         {
           "platform": "android",
@@ -64,9 +64,9 @@
           ],
           "delivery": "plugin_bundle",
           "fileFormat": "zip",
-          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.ijk-1.1.0-android-armeabi-v7a.zip",
-          "size": 5386953,
-          "sha256": "2dfc85d33a48f4e22d929808047fce2be170e14ada08f206f4edb25fca21ccae",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.ijk-1.1.2-android-armeabi-v7a.zip",
+          "size": 5387602,
+          "sha256": "27ffb25f1b9206ed3eb1d3ad718b758def3a02241318d0be891a1c133a54638a",
           "executableFiles": [
             "lib/libijk_plugin.so",
             "lib/libijkffmpeg.so",
@@ -86,7 +86,7 @@
           "pluginRuntime": "c_abi",
           "entrypoint": "lib/libijk_plugin.so",
           "manifestFile": "plugin.json",
-          "signature": "Dg1EvzJM5iUAEs8pMHMGzgjUr6n_vwrYUDZaAf9UdE7loONYlH0h9KoenvwuzSGaCNgpffhOj7eQMPAuunDwBQ"
+          "signature": "WG4z1Zfem-CVtzWUQuQskrGuyz-vAfwU3l2SJhw9MMbzrvHLUG8QCRDzgea_tLwZhG5e4vj_tVWH2vpB2ZHXCg"
         },
         {
           "platform": "android",
@@ -95,9 +95,9 @@
           ],
           "delivery": "plugin_bundle",
           "fileFormat": "zip",
-          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.ijk-1.1.0-android-x86_64.zip",
-          "size": 6541416,
-          "sha256": "4e6f2f292ad7497aace9e7beeba052cb501aeec235c929e227d4c8cb8f00f732",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.ijk-1.1.2-android-x86_64.zip",
+          "size": 6542093,
+          "sha256": "c8c96d91899fbd4d7cc9eebdfce1f555da0abfa75e117d637936e47daddeab92",
           "executableFiles": [
             "lib/libijk_plugin.so",
             "lib/libijkffmpeg.so",
@@ -117,7 +117,7 @@
           "pluginRuntime": "c_abi",
           "entrypoint": "lib/libijk_plugin.so",
           "manifestFile": "plugin.json",
-          "signature": "bEsr4DdG7gCGX8ZAqNghVRL_F9E1073nRGG87mc0FihN6RdSVX7806WPveEJDWxNHtRu1QMDGDtMcWTc6Qf6Aw"
+          "signature": "dBSe-zy_PuJP5v__vWS4_TmhvaN9o_uT2gsYYv78d_F0Nxk_EPsXjpvcRM3qB-c-vuI2zUdOgFuUjIDYldWoBA"
         }
       ],
       "displayName": "IJKPlayer",
@@ -389,5 +389,5 @@
       "signature": "r8fZNvZ8Nq01mEoU40qGqsV-bIFvywox7lsQQ62YeOimr4LpA0V-GRE0GnUmi9F--QmilDVe7b4PXYuHu9A1AQ"
     }
   ],
-  "signature": "uuVMSfWmQWwwXUpS1xLo1rPj8xkkcvcGriWxS3QUjVRKn5JfwvM099AkzExb7D2078yg0A-OFuHtifGNrSz8Dg"
+  "signature": "m40biirgWw0ud27-Y_NODTUxVWy4dV_Yv6uPv2hht_Db9BI7nnd7wKwCjvkHQ4WQgyQe594jtkeajJl1uIBCBQ"
 }
