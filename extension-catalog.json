@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "sequence": 2,
+  "sequence": 3,
   "expiresAt": "2027-06-17T00:00:00.000Z",
   "keyId": "release-1",
   "entries": [
     {
       "id": "official.player.ijk",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "kind": "player",
       "publisher": "GatherTV",
       "minHostVersion": "1.0.0",
@@ -33,9 +33,9 @@
           ],
           "delivery": "plugin_bundle",
           "fileFormat": "zip",
-          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.ijk-1.0.1-android-arm64-v8a.zip",
-          "size": 6294149,
-          "sha256": "78b7225de41a76510771d7bbc313c1868f301667252797dea3c98247be923977",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.ijk-1.1.0-android-arm64-v8a.zip",
+          "size": 6296051,
+          "sha256": "4361b2d3d65c373a76b78fe49051c2deab907d05b4a1afd5b7f78389ffa103db",
           "executableFiles": [
             "lib/libijk_plugin.so",
             "lib/libijkffmpeg.so",
@@ -55,7 +55,7 @@
           "pluginRuntime": "c_abi",
           "entrypoint": "lib/libijk_plugin.so",
           "manifestFile": "plugin.json",
-          "signature": "eDa2WfXVUvK2vhR2W3uf7dUmVSKxnszb-1s-mAy_DmGeKzHeqObTQb0ZsIswsx0qVdnjJt7J1qbkhbt7I73aCA"
+          "signature": "7jFmimlc2kI6GHa-dbd84Tpcy4nrd_ceF4pKuAsmi3J0yDkLkyZN9nOWmTgFtbmdHlQ8-IEBCwvuLbpNPBoADA"
         },
         {
           "platform": "android",
@@ -64,9 +64,9 @@
           ],
           "delivery": "plugin_bundle",
           "fileFormat": "zip",
-          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.ijk-1.0.1-android-armeabi-v7a.zip",
-          "size": 5384579,
-          "sha256": "2c5240af4d9a6297af088a026d6e2512ef18b36c7f5c2e21cfcd3cf70d669831",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.ijk-1.1.0-android-armeabi-v7a.zip",
+          "size": 5386953,
+          "sha256": "2dfc85d33a48f4e22d929808047fce2be170e14ada08f206f4edb25fca21ccae",
           "executableFiles": [
             "lib/libijk_plugin.so",
             "lib/libijkffmpeg.so",
@@ -86,7 +86,7 @@
           "pluginRuntime": "c_abi",
           "entrypoint": "lib/libijk_plugin.so",
           "manifestFile": "plugin.json",
-          "signature": "QJh5GCQKSohmRRgFBvuiV0sOCUvHce2TFaB9YfYVG1M17Q6vv7yTVVCP68oYL39Z65M5g80LuAFxX-QHXbdtDA"
+          "signature": "Dg1EvzJM5iUAEs8pMHMGzgjUr6n_vwrYUDZaAf9UdE7loONYlH0h9KoenvwuzSGaCNgpffhOj7eQMPAuunDwBQ"
         },
         {
           "platform": "android",
@@ -95,9 +95,9 @@
           ],
           "delivery": "plugin_bundle",
           "fileFormat": "zip",
-          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.ijk-1.0.1-android-x86_64.zip",
-          "size": 6539394,
-          "sha256": "e1548db6e2a8c4037e71d72588d96a4fb2b6886ff9197bdc363f45a3d1eccf14",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.ijk-1.1.0-android-x86_64.zip",
+          "size": 6541416,
+          "sha256": "4e6f2f292ad7497aace9e7beeba052cb501aeec235c929e227d4c8cb8f00f732",
           "executableFiles": [
             "lib/libijk_plugin.so",
             "lib/libijkffmpeg.so",
@@ -117,7 +117,7 @@
           "pluginRuntime": "c_abi",
           "entrypoint": "lib/libijk_plugin.so",
           "manifestFile": "plugin.json",
-          "signature": "DUK4baPGJv_TPyPWgPw6_cQTHa7zf7eZn8_T3zyjJ73lVzEkk3qugticwnoR_4FPkZD_LW0ok6TgjQpvBbZLBw"
+          "signature": "bEsr4DdG7gCGX8ZAqNghVRL_F9E1073nRGG87mc0FihN6RdSVX7806WPveEJDWxNHtRu1QMDGDtMcWTc6Qf6Aw"
         }
       ],
       "displayName": "IJKPlayer",
@@ -127,7 +127,7 @@
     },
     {
       "id": "official.player.exoplayer",
-      "version": "1.0.1",
+      "version": "1.1.0",
       "kind": "player",
       "publisher": "GatherTV",
       "minHostVersion": "1.0.0",
@@ -154,9 +154,9 @@
           ],
           "delivery": "plugin_bundle",
           "fileFormat": "zip",
-          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.exoplayer-1.0.1-android-universal.zip",
-          "size": 4147063,
-          "sha256": "50fb420184a29cbc7b31ceae0c6f70f03d5a31526df37939c80a3f167cfd8b97",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.exoplayer-1.1.0-android-universal.zip",
+          "size": 4151601,
+          "sha256": "94a9d3d885ac12c61aa80c7bf46e1ce5f5feebce9d41e71b43c2b8ff4ed30cdf",
           "executableFiles": [],
           "requiredFiles": [
             "exoplayer.jar",
@@ -168,7 +168,7 @@
           "pluginRuntime": "dex",
           "entrypoint": "exoplayer.jar",
           "manifestFile": "plugin.json",
-          "signature": "wVEICcPviOxbEMkoL20qEtlj1ZYkrW0mM6suFC-zjOKBsUiXYeDuj7xuvYrMSp3vcXiEUQT5fjKq860Ocvd0BQ"
+          "signature": "qHxGBlel81POLsH67mJyUjqm9zsF4-z8J-T0lyXVrABwSum9XAOgDZ5vCeQaSZ7na-T1d3NRMg8NsWQvec1OBQ"
         }
       ],
       "displayName": "ExoPlayer",
@@ -389,5 +389,5 @@
       "signature": "r8fZNvZ8Nq01mEoU40qGqsV-bIFvywox7lsQQ62YeOimr4LpA0V-GRE0GnUmi9F--QmilDVe7b4PXYuHu9A1AQ"
     }
   ],
-  "signature": "cI2WrmPgT0idUrleC1jD7P_7G_c85nGCnOPD6jn0EiM0a5uDPP2tCVggBMugGMVK8hDf1b0TC6hYBJnkIt5VCA"
+  "signature": "hOtmNSJ0OtkxuE9clH4Hzu1b1MgiK8L4juQeQDvG6QXqgWV2M1tXlYvEhpsQxO4NdqTk7YC0l7JkKJUgz7euBg"
 }
