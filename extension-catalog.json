@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
-  "sequence": 7,
+  "sequence": 8,
   "expiresAt": "2027-06-17T00:00:00.000Z",
   "keyId": "release-1",
   "entries": [
     {
       "id": "official.player.ijk",
-      "version": "1.1.3",
+      "version": "1.2.0",
       "kind": "player",
       "publisher": "GatherTV",
       "minHostVersion": "1.0.0",
@@ -19,10 +19,11 @@
         "engineCapabilities": {
           "httpProxy": true,
           "superResolution": false,
-          "bufferControl": true,
+          "bufferControl": false,
           "softwareDecode": true,
           "subtitleTracks": false,
-          "firstFrame": true
+          "firstFrame": true,
+          "audioTracks": true
         }
       },
       "artifacts": [
@@ -33,9 +34,9 @@
           ],
           "delivery": "plugin_bundle",
           "fileFormat": "zip",
-          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.ijk-1.1.3-android-arm64-v8a.zip",
-          "size": 6297588,
-          "sha256": "a04a160c35e5a3560aa6eb07ff5b7f1ace519cef800215b27b18e77d47473567",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.ijk-1.2.0-android-arm64-v8a.zip",
+          "size": 6301941,
+          "sha256": "9003265d9e6b9dcc935047f298c80351e895cef9e014b2d46ace50612b6ab21b",
           "executableFiles": [
             "lib/libijk_plugin.so",
             "lib/libijkffmpeg.so",
@@ -55,7 +56,7 @@
           "pluginRuntime": "c_abi",
           "entrypoint": "lib/libijk_plugin.so",
           "manifestFile": "plugin.json",
-          "signature": "p5gysSPTP02vZGm4EQ_fHQYcYzEp7MUbUQqQb-DaoqN4G1li_X0SE8hraDTd8vGGzVTMq3gDmd9oo4L8R1myAQ"
+          "signature": "UVAfJh2nR3oEb1JWEFRKtKfwJW7vDQuR4psOGww6EqgSjjLa_qhhOF2LZ3bM0y4W3Ih3Wtc7loirRGJJhL9UCg"
         },
         {
           "platform": "android",
@@ -64,9 +65,9 @@
           ],
           "delivery": "plugin_bundle",
           "fileFormat": "zip",
-          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.ijk-1.1.3-android-armeabi-v7a.zip",
-          "size": 5388545,
-          "sha256": "2f44a3c99a4bd4a58cdf6efa7e9fad20051562cab64315a9d18f457194334a8a",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.ijk-1.2.0-android-armeabi-v7a.zip",
+          "size": 5393841,
+          "sha256": "ea04231fd0176ab28e3707e7ae7d90ac492a64c38d576fd4592a3ab517053a42",
           "executableFiles": [
             "lib/libijk_plugin.so",
             "lib/libijkffmpeg.so",
@@ -86,7 +87,7 @@
           "pluginRuntime": "c_abi",
           "entrypoint": "lib/libijk_plugin.so",
           "manifestFile": "plugin.json",
-          "signature": "VH7v-Hq_MdLCvmYMofFsIGeF8dKTY1G-vWtA6J25dXEprompzJcZq9Fk0Z4Tj6whYt8nncOyfFJV9rLB0nZVBg"
+          "signature": "-3nCrRF8ailoDspyMbu0nKpMoaiy1Jj9H2pcEZduB85i2982aPqmf8hL8oJDO9jmRKQVGEyvPlrF8uBIbaMzBQ"
         },
         {
           "platform": "android",
@@ -95,9 +96,9 @@
           ],
           "delivery": "plugin_bundle",
           "fileFormat": "zip",
-          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.ijk-1.1.3-android-x86_64.zip",
-          "size": 6543032,
-          "sha256": "c40ddd0886bd64a64aca25fc204b6baa580bb57951fb0eae84e5a3429ba63605",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.ijk-1.2.0-android-x86_64.zip",
+          "size": 6547246,
+          "sha256": "52f7ced4b00c0c790ec72fd7ece302c9c75e63bba712fa9979b0ede99a4b9b25",
           "executableFiles": [
             "lib/libijk_plugin.so",
             "lib/libijkffmpeg.so",
@@ -117,7 +118,7 @@
           "pluginRuntime": "c_abi",
           "entrypoint": "lib/libijk_plugin.so",
           "manifestFile": "plugin.json",
-          "signature": "7ABGfcjB6kunv-_GtBwrtyIbrOGQISO2Jg_-c6TDCPK94aP73u-AdVn5kd9qmQoEpD_SbVMcw6BhVbS-bM2ZBw"
+          "signature": "T7Pm7qfYj5jSmk-qKRacYYFEwm2L6FcdkAPlJKuTNcu0lkw0vLOW4VFeEBQ_D1TwL2YfuFlK3Mp9y7BkwlOQAg"
         }
       ],
       "displayName": "IJKPlayer",
@@ -127,7 +128,7 @@
     },
     {
       "id": "official.player.exoplayer",
-      "version": "1.1.2",
+      "version": "1.2.0",
       "kind": "player",
       "publisher": "GatherTV",
       "minHostVersion": "1.0.0",
@@ -140,10 +141,11 @@
         "engineCapabilities": {
           "httpProxy": true,
           "superResolution": false,
-          "bufferControl": true,
-          "softwareDecode": false,
+          "bufferControl": false,
+          "softwareDecode": true,
           "subtitleTracks": true,
-          "firstFrame": true
+          "firstFrame": true,
+          "audioTracks": true
         }
       },
       "artifacts": [
@@ -154,9 +156,9 @@
           ],
           "delivery": "plugin_bundle",
           "fileFormat": "zip",
-          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.exoplayer-1.1.2-android-universal.zip",
-          "size": 4152760,
-          "sha256": "e459b4d87bc135e736c2a5523b5b2b378c30c48abd95f9c8c9cb4305cc363f5a",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.exoplayer-1.2.0-android-universal.zip",
+          "size": 4154620,
+          "sha256": "39cb68059aa4e8184b748b18e9f895b7c8d785ad33c14fd0a5bc15a269bb8bde",
           "executableFiles": [],
           "requiredFiles": [
             "exoplayer.jar",
@@ -168,7 +170,7 @@
           "pluginRuntime": "dex",
           "entrypoint": "exoplayer.jar",
           "manifestFile": "plugin.json",
-          "signature": "XWK3yFT_AHbq0FFSfG9p8P0H2rg31Nuub-hIwa1LqEzS5BWbi7M-qLnS0k5X_JzKK5s8Fx0Ia1aRvQGeleHeBg"
+          "signature": "dJW4ODJj6I-3EzgdPmdaSLu4v39GltxkLzgV5aevOeYV79d9ruXff2i1oCwglkRa51XvPlr3gDvs8jTvwBLEDA"
         }
       ],
       "displayName": "ExoPlayer",
@@ -379,6 +381,133 @@
       "license": "PHP-3.01",
       "source": "https://github.com/lalifeier/gathertv-hub",
       "description": "GatherTV PHP runtime archive (bionic PIE unpacked directory runtime)"
+    },
+    {
+      "id": "official.player.mdk",
+      "version": "1.0.0",
+      "kind": "player",
+      "publisher": "GatherTV",
+      "minHostVersion": "1.0.0",
+      "payload": {
+        "apiVersion": 1,
+        "capabilities": [
+          "player.video"
+        ],
+        "dependencies": [],
+        "engineCapabilities": {
+          "httpProxy": true,
+          "superResolution": false,
+          "bufferControl": true,
+          "softwareDecode": true,
+          "subtitleTracks": true,
+          "firstFrame": true,
+          "audioTracks": true
+        }
+      },
+      "artifacts": [
+        {
+          "platform": "android",
+          "abis": [
+            "arm64-v8a"
+          ],
+          "delivery": "plugin_bundle",
+          "fileFormat": "zip",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.mdk-1.0.0-android-arm64-v8a.zip",
+          "size": 8794062,
+          "sha256": "1a10bb15418cf775248efe27f1b1bc51fb0753e20816cbe2b889a093b0fadc85",
+          "executableFiles": [
+            "lib/libass.so",
+            "lib/libc++_shared.so",
+            "lib/libdav1d.so",
+            "lib/libffmpeg.so",
+            "lib/libmdk.so",
+            "lib/libmdk_plugin.so"
+          ],
+          "requiredFiles": [
+            "lib/libass.so",
+            "lib/libc++_shared.so",
+            "lib/libdav1d.so",
+            "lib/libffmpeg.so",
+            "lib/libmdk.so",
+            "lib/libmdk_plugin.so",
+            "licenses/FVP-BSD-3-Clause.txt",
+            "licenses/MDK-SDK-NOTICE.md",
+            "plugin.json"
+          ],
+          "pluginRuntime": "c_abi",
+          "entrypoint": "lib/libmdk_plugin.so",
+          "manifestFile": "plugin.json",
+          "signature": "38ViieapUxf25aVJz-bw2GppYFD9F0nou-ioKt6T7btTP-Ig2I_QfL1qWEubXksc7VaS-oAREvqd32WWrEw_Dg"
+        },
+        {
+          "platform": "android",
+          "abis": [
+            "armeabi-v7a"
+          ],
+          "delivery": "plugin_bundle",
+          "fileFormat": "zip",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.mdk-1.0.0-android-armeabi-v7a.zip",
+          "size": 7820088,
+          "sha256": "051a4cb953d0999639bf82897a42154fddb26783e078f454b8027d0184fb97d0",
+          "executableFiles": [
+            "lib/libass.so",
+            "lib/libc++_shared.so",
+            "lib/libdav1d.so",
+            "lib/libffmpeg.so",
+            "lib/libmdk.so",
+            "lib/libmdk_plugin.so"
+          ],
+          "requiredFiles": [
+            "lib/libass.so",
+            "lib/libc++_shared.so",
+            "lib/libdav1d.so",
+            "lib/libffmpeg.so",
+            "lib/libmdk.so",
+            "lib/libmdk_plugin.so",
+            "licenses/FVP-BSD-3-Clause.txt",
+            "licenses/MDK-SDK-NOTICE.md",
+            "plugin.json"
+          ],
+          "pluginRuntime": "c_abi",
+          "entrypoint": "lib/libmdk_plugin.so",
+          "manifestFile": "plugin.json",
+          "signature": "NXKDhgdnNuNIa0FaQB_w1Xn5Cfd5U6DzYmXu_3Y9baDbZer0eNZ_lqUYnqtrayImldI_I2OZXotb1q38c7lODQ"
+        },
+        {
+          "platform": "android",
+          "abis": [
+            "x86_64"
+          ],
+          "delivery": "plugin_bundle",
+          "fileFormat": "zip",
+          "url": "https://github.com/lalifeier/gathertv-hub/releases/download/extensions-v1.0.0/official.player.mdk-1.0.0-android-x86_64.zip",
+          "size": 7926269,
+          "sha256": "585e2e9fa061477fe9b5a26c15bcef1971d11cffddae11e9633af112524984bf",
+          "executableFiles": [
+            "lib/libc++_shared.so",
+            "lib/libffmpeg.so",
+            "lib/libmdk.so",
+            "lib/libmdk_plugin.so"
+          ],
+          "requiredFiles": [
+            "lib/libc++_shared.so",
+            "lib/libffmpeg.so",
+            "lib/libmdk.so",
+            "lib/libmdk_plugin.so",
+            "licenses/FVP-BSD-3-Clause.txt",
+            "licenses/MDK-SDK-NOTICE.md",
+            "plugin.json"
+          ],
+          "pluginRuntime": "c_abi",
+          "entrypoint": "lib/libmdk_plugin.so",
+          "manifestFile": "plugin.json",
+          "signature": "N9XLCHzzTVDuhhtn47JhVLxsxP-OwJWZ2KD03e3ia4cAdYeUt6iPIiYXAKWZnL9fZIzYRR7Qls8VP1FmT4SSCw"
+        }
+      ],
+      "displayName": "MDK",
+      "license": "BSD-3-Clause AND LicenseRef-MDK-SDK-0.41.0",
+      "source": "https://github.com/wang-bin/mdk-sdk/tree/v0.41.0",
+      "description": "MDK video plugin for Android with selectable audio tracks, text subtitle cues and low-latency buffer control."
     }
   ],
   "keyAuthorizations": [
@@ -389,5 +518,5 @@
       "signature": "r8fZNvZ8Nq01mEoU40qGqsV-bIFvywox7lsQQ62YeOimr4LpA0V-GRE0GnUmi9F--QmilDVe7b4PXYuHu9A1AQ"
     }
   ],
-  "signature": "JSFPpNUBYo9ESRbWGPgXTKaVBWeRwQGIlxxa5aM-AIjqTKyqbp8SyMiemlZO-lrAbTOMy5StuGMoKQFtdQylBQ"
+  "signature": "zyDYRgVsKANnq9hqMjUi-GtAJMlj3qJ3j2hfY7ibV5kdM_0mXdsV0T7M9aFyPmXD54GJCLklAOl_XrdDHeM4Ag"
 }
